@@ -1,6 +1,6 @@
 """Extract local sources, validate an authored reading plan and build an offline page."""
 from pathlib import Path
-import argparse, base64, html, json, math, re, shutil
+import argparse, base64, json, math, re
 
 ASSETS = Path(__file__).resolve().parents[1] / "assets"
 
@@ -33,8 +33,11 @@ def extract(path, dest):
         with pdf.PdfDocument(path) as doc:
             for index in range(len(doc)):
                 page = doc[index]
-                with page.get_textpage() as source:
+                source = page.get_textpage()
+                try:
                     value = source.get_text_bounded()
+                finally:
+                    source.close()
                 write(dest / f"p{index+1:04}.txt", value)
                 scale = min(1.7, 1800 / max(page.get_size()))
                 page.render(scale=scale).to_pil().convert("RGB").save(

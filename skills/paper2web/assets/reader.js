@@ -82,7 +82,7 @@ function plot(s){
   plate.append(hit);
  }
  if(s.pageImage){
-  const more=node('details');more.append(node('summary','查看原始页面'),plate);box.append(more);
+  const more=node('details');more.open=active;more.append(node('summary','查看原始页面'),plate);box.append(more);
  }else box.append(controls,plate,info);
  const route=s.route||Object.keys(s.routes||{})[0];
  if(route&&s.routes[route])paint(route,s.routes[route]);

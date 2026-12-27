@@ -65,7 +65,9 @@ summary{cursor:pointer;font-weight:600}
 .guided{padding-bottom:var(--bottom)}
 .guided nav{max-height:calc(94dvh - var(--bottom))}
 .guided .plate img{max-height:max(210px,calc(100dvh - var(--bottom) - 226px))}
-.guided #reading{display:none}
+.guided #visual:not(:empty)+#reading{display:none}
+.guided #visual:empty+#reading{padding:24px;border-left:3px solid var(--teal);background:#f0f8f5;font-size:clamp(17px,1.4vw,21px)}
+.guided #visual:has(details:not([open]))+#reading{display:block}
 dialog{max-width:min(94vw,800px);width:100%;max-height:88dvh;color:var(--ink);padding:0 24px 25px;border:none;border-radius:14px}
 dialog::backdrop{background:#0b202b88}
 dialog>.row{position:sticky;top:0;background:white;padding:14px 0;border-bottom:1px solid var(--edge)}
