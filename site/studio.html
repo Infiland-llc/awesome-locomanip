@@ -1,0 +1,15 @@
+<div class="container" id="studio" data-studio>
+ <div class="pitch">
+ <small>Paper2Web　 /　 本地阅读工具</small>
+ <h1>把一篇论文，<br>变成<span>可听的导读。</span></h1>
+ <p>导入论文或粘贴文章，按章节阅读、听讲解，再导出一个可以离线打开的网页。</p>
+ <div class="links"><button id="demo">试读交互示例　↗</button><a href="https://github.com/Infiland-llc/awesome-locomanip/tree/main/skills/paper2web" target="_blank" rel="noopener">获取 Codex 技能 ↗</a></div>
+ </div>
+ <div id="importBox">
+ <div class="row" id="tabs"><button class="active" id="uploadTab">导入文件</button><button id="textTab">粘贴文章</button></div>
+ <div id="drop"><svg width="54" height="58" viewBox="0 0 54 58" aria-hidden="true"><g stroke="#08745e" stroke-width="2" stroke-linejoin="round" fill="#fff"><path d="M10 2H32L45 15V53H10Z"/><path d="M32 2V15H45M17 23H38M17 30H31M17 37H27"/><circle cx="41" cy="43" r="11" fill="#ccf4db"/><path d="M41 48V38M36 43L41 38L46 43"/></g></svg>
+ <b>将文章拖到这里</b><p>PDF、Markdown、TXT 或导读 JSON</p><button id="pick" class="primary">选择文件</button><input id="file" type="file" accept=".pdf,.md,.txt,.markdown,.json" hidden></div>
+ <div id="pasteBox" hidden><textarea id="paste" placeholder="第一行写标题，接着粘贴正文…" aria-label="文章内容"></textarea><button class="primary" id="convert">生成阅读页 →</button></div>
+ <p id="notice" role="status">文件只在当前浏览器处理，不会上传。</p></div>
+ <section id="how"><div><small>01　网页摘读</small><p>按原文分段，保留页码和出处。浏览器有本地语音时可以自动朗读。</p></div><div><small>02　深度导览</small><p>把文章交给 Codex 的 Paper2Web 技能，生成连贯讲稿、原图热点与可验证的公式实验。</p></div><div><small>03　离线成品</small><p>导出独立 HTML，保留导览和交互。导出文件可能含文章内容，请自行决定分享范围。</p></div></section>
+</div>

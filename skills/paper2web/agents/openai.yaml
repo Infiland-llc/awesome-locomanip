@@ -1,0 +1,4 @@
+interface:
+  display_name: "Paper2Web"
+  short_description: "把论文或文章转成可离线阅读、交互探索与语音导览的单页网页"
+  default_prompt: "用 $paper2web 将这篇论文做成交互式导览，保留原始证据并给我可离线打开的网页。"

@@ -1,0 +1,14 @@
+node_modules/
+dist/
+workspace/
+*.pyc
+__pycache__/
+.venv/
+.env*
+.DS_Store
+*.mp3
+*.wav
+*.pdf
+*.dat
+playwright-report/
+test-results/

@@ -1,0 +1,12 @@
+{
+  "name": "paper2web-site",
+  "private": true,
+  "scripts": {
+    "build": "python tools/site.py",
+    "test": "node tests/browser.cjs"
+  },
+  "devDependencies": {
+    "pdfjs-dist": "6.5.438",
+    "playwright": "1.58.2"
+  }
+}

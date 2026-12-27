@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Paper2Web · 论文交互导览</title>
+<style>/* STYLE */</style>
+</head>
+<body>
+<header><div class="container row">
+<strong class="brand"><svg viewBox="0 0 34 34" aria-hidden="true"><path d="M3 5h12l5 5h10v19H18l-5-5H3Z" fill="#d2f4e2"/><path d="M4 4h11l5 5h10v20H19l-5-5H4ZM14 24V10h9m-4 18V14h10" fill="none" stroke="#006850" stroke-width="2.4"/></svg>Paper2Web</strong>
+<div class="row" id="headTools"><button id="scriptBtn">完整讲稿</button><button id="exportBtn">导出网页 ↓</button></div>
+</div></header>
+<!-- STUDIO -->
+<main class="container" hidden>
+<div class="titleRow"><div><small id="eyebrow"></small><h1 id="title"></h1><p id="overview"></p></div><button class="primary" id="begin">▶ 开始导览</button></div>
+<div class="spread">
+<nav id="chapters" aria-label="章节导航"></nav>
+<article id="page">
+<div id="path"></div><h2 id="heading"></h2><div id="visual"></div>
+<div id="reading"></div><div id="explore"></div><footer id="source"></footer>
+</article></div>
+</main>
+<aside id="dock" hidden aria-label="导览播放">
+<div class="container"><div id="caption" aria-live="polite"></div>
+<div class="row"><button id="prev" aria-label="上一段">‹</button><button id="play"></button><button id="next" aria-label="下一段">›</button>
+<input id="seek" type="range" min="0" aria-label="段落进度"><span id="count"></span>
+<select id="voice" aria-label="语音"></select>
+<select id="rate" aria-label="速度"><option>0.8</option><option selected value="1">1×</option><option value="1.25">1.25×</option><option value="1.5">1.5×</option></select>
+<button id="end">退出</button></div><div id="warning" role="status"></div></div>
+</aside>
+<dialog id="transcript"><div class="row"><b>完整讲稿</b><button id="dismiss">关闭 ×</button></div><section></section></dialog>
+<script type="application/json" id="payload">DATA_JSON</script>
+<script id="runtime">/* READER */</script>
+<!-- IMPORTER -->
+</body></html>
